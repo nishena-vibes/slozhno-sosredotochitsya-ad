@@ -11,8 +11,6 @@
   background-attachment: fixed;
 }
 
-/* Декоративные уголки для шапки и футера */
-
 .decorated-zone {
   position: relative;
 }
@@ -40,8 +38,6 @@
   border-inline-start: 1px solid var(--decor-color);
 }
 
-/* Общие текстовые и декоративные классы */
-
 .title-decor {
   color: var(--title-decor-color);
   background-color: var(--accent-color);
@@ -64,7 +60,7 @@
   outline: 1px solid currentColor;
 }
 
-/* Шапка */
+/* Header */
 
 .header {
   display: grid;
@@ -154,7 +150,7 @@
   font-weight: 700;
 }
 
-/* Основной контент */
+/* Content */
 
 .content {
   display: grid;
@@ -198,7 +194,7 @@
   font-weight: 400;
 }
 
-/* Галерея */
+/* Gallery */
 
 .gallery {
   display: grid;
@@ -220,7 +216,7 @@
   object-position: center;
 }
 
-/* Футер */
+/* Footer */
 
 .footer {
   display: grid;
@@ -238,8 +234,6 @@
   line-height: 82.5%;
   text-shadow: 2px 2px 0 var(--accent-color);
 }
-
-/* Планшеты (>= 768px) */
 
 @media (width >= 768px) {
   :root {
@@ -301,8 +295,6 @@
     grid-row: span 2;
   }
 }
-
-/* Десктоп (>= 1024px) */
 
 @media (width >= 1024px) {
   .header,
